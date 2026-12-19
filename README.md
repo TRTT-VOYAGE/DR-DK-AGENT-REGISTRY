@@ -1,5 +1,10 @@
 # DR-DK-AGENT-REGISTRY
-DR-DK-AGENT-REGISTRY
+
+A documentation workspace for defining and reviewing the DR-DK agent registry.
+
+## Current scope
+
+This repository currently contains this README only. It does not provide an executable registry service, an agent-discovery endpoint, runtime registration, or credential handling.
 
 ---
 
