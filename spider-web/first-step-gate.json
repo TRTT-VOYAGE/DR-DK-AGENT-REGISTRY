@@ -1,0 +1,45 @@
+{
+  "schema_version": "1.0.0",
+  "task_id": "DKLP-0024",
+  "batch_id": "DKLP-BATCH-02-2026-12-25",
+  "generation": 4,
+  "parent_task_id": "DKLP-0015",
+  "parent_pr_url": "https://github.com/TRTT-VOYAGE/Zero-Trust-Secret-Backup-Guardian/pull/7",
+  "repository": {
+    "full_name": "TRTT-VOYAGE/DR-DK-AGENT-REGISTRY",
+    "repository_id": 1479155018,
+    "visibility": "public",
+    "fork": false,
+    "archived": false,
+    "default_branch": "main",
+    "observed_base_sha": "db23d26a77b8203750c01970790739ae851dfbb1"
+  },
+  "preflight": {
+    "readme": "PASS",
+    "repository_instructions": "No AGENTS.md, CONTRIBUTING.md or SECURITY.md found",
+    "license_file": "No LICENSE/LICENCE/COPYING file found; no third-party code copied",
+    "open_pull_requests": [],
+    "workflow_files": [],
+    "workflow_execution": "NOT_CONFIGURED",
+    "source_paths_reviewed": [
+      "README.md"
+    ],
+    "scope": "Record the current repository as a public identity/role catalogue only. No machine-readable registry, agent authentication, runtime, permissions or execution engine was found in the reviewed repository tree."
+  },
+  "spider_web": {
+    "node_manifest_path": ".github/TRTT-SPIDER-WEB-NODE.yml",
+    "node_manifest_status": "PRESENT_ON_MAIN",
+    "relationship": "scope_member_and_portfolio_listing_only",
+    "technical_edge_status": "NOT_VERIFIED",
+    "runtime_api_database_deployment": "NOT_TESTED"
+  },
+  "change": {
+    "purpose": "Add the repository-specific First-Step Gate evidence and reconcile the stale node manifest lifecycle; do not imply unimplemented registry functionality.",
+    "third_party_code_added": false,
+    "credentials_or_secrets_added": false,
+    "workflow_dispatch": false,
+    "production_deployment": false,
+    "merge_authority": "OWNER_ONLY",
+    "rollback": "Revert this PR commit; no agent records or runtime state are changed."
+  }
+}
